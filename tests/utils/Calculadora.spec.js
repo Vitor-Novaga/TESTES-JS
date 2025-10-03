@@ -1,8 +1,9 @@
 import { Calculadora } from "../../src/utils/Calculadora.js";
 
-let calculadora;
-
 describe('Testes unitários da classe Calculadora.js', () => {
+
+    let calculadora;
+
     beforeEach(() => {
         calculadora = new Calculadora();
     });
