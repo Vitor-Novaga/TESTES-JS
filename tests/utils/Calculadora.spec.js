@@ -32,7 +32,7 @@ describe("Calculadora.js", () => {
     test("Deve subtrair dois valores positivos", () => {
       expect(calculadora.subtrair(10, 3)).toBe(7);
     });
-    test("Deve lançar erro se parâmetro for string", () => {
+    test("Deve lançar erro se parâmetro for inválido", () => {
       expect(() => calculadora.subtrair("a", 2)).toThrow(TypeError);
     });
   });
